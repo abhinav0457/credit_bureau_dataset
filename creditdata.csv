@@ -1,0 +1,8 @@
+customer_id,region,credit_score,income,loan_amount,default_flag
+1,East,720,45000,20000,0
+2,West,680,52000,25000,1
+3,North,640,39000,15000,0
+4,East,780,60000,28000,0
+5,West,710,47000,20000,0
+6,South,590,35000,12000,1
+7,East,830,65000,30000,0
